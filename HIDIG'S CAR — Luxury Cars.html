@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<!-- saved from url=(0033)http://127.0.0.1:64630/#dashboard -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIDIG'S CAR — Luxury Cars</title>
+  <link rel="stylesheet" href="./HIDIG&#39;S CAR — Luxury Cars_files/style.css">
+<!-- Code injected by Five-server -->
+  <script async="" data-id="five-server" data-file="c:\Users\LENOVO\OneDrive\Desktop\website\index.html" type="application/javascript" src="./HIDIG&#39;S CAR — Luxury Cars_files/fiveserver.js.download"></script>
+  <style>      
+      /* Injected by five-server */
+      /*[data-highlight="true"] {
+        border: 1px rgb(90,170,255) solid !important;
+        background-color: rgba(155,215,255,0.5);
+        animation: fadeOutHighlight 1s forwards 0.5s;
+      }
+      img[data-highlight="true"] {
+        filter: sepia(100%) hue-rotate(180deg) saturate(200%);
+        animation: fadeOutHighlightIMG 0.5s forwards 0.5s;
+      }*/
+      @keyframes fadeOutHighlight {
+        from {background-color: rgba(155,215,255,0.5);}
+        to {background-color: rgba(155,215,255,0);}
+      }      
+      @keyframes fadeOutHighlightIMG {
+        0% {filter: sepia(100%) hue-rotate(180deg) saturate(200%);}
+        33% {filter: sepia(66%) hue-rotate(180deg) saturate(100%);}
+        50% {filter: sepia(50%) hue-rotate(90deg) saturate(50%);}
+        66% {filter: sepia(33%) hue-rotate(0deg) saturate(100%);}
+        100% {filter: sepia(0%) hue-rotate(0deg) saturate(100%);}
+      }
+      @keyframes fiveserverInfoPopup {
+        0%   {top:-40px;}
+        15%  {top:4px;}
+        85%  {top:4px;}
+        100% {top:-40px;}
+      }
+      /*smaller*/
+      @media (max-width: 640px) {
+        #fiveserver-info-wrapper {
+          max-width: 98%;
+        }
+        #fiveserver-info {
+          border-radius: 0px;
+        }      
+      }
+
+      </style></head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">HIDIG'S CAR</div>
+    <nav>
+      <a href="http://127.0.0.1:64630/#home">Home</a>
+      <a href="http://127.0.0.1:64630/#cars">Cars</a>
+      <a href="http://127.0.0.1:64630/#dashboard">Dashboard</a>
+      <a href="http://127.0.0.1:64630/#contact">Contact</a>
+      <button id="loginBtn">Login</button>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <h1>Experience True Luxury</h1>
+    <p>Explore and own the most exclusive cars around the world.</p>
+  </section>
+
+  <!-- CARS -->
+  <section id="cars" class="cars-section">
+    <h2>Our Luxury Collection</h2>
+    <div id="carList" class="car-list"><div class="car">
+      <img src="./HIDIG&#39;S CAR — Luxury Cars_files/rolls-royce-2725311_1280.jpg" alt="Rolls-Royce Phantom">
+      <div class="info">
+        <h3>Rolls-Royce Phantom</h3>
+        <p>Price: $1,200,000</p>
+      </div></div><div class="car">
+      <img src="./HIDIG&#39;S CAR — Luxury Cars_files/lamborghini-4814885_1280.jpg" alt="Lamborghini Aventador">
+      <div class="info">
+        <h3>Lamborghini Aventador</h3>
+        <p>Price: $550,000</p>
+      </div></div><div class="car">
+      <img src="./HIDIG&#39;S CAR — Luxury Cars_files/bentley-3538015_1280.jpg" alt="Bentley Continental GT">
+      <div class="info">
+        <h3>Bentley Continental GT</h3>
+        <p>Price: $220,000</p>
+      </div></div><div class="car">
+      <img src="./HIDIG&#39;S CAR — Luxury Cars_files/ferrari-5280968_1280.jpg" alt="Ferrari SF90">
+      <div class="info">
+        <h3>Ferrari SF90</h3>
+        <p>Price: $625,000</p>
+      </div></div><div class="car">
+      <img src="./HIDIG&#39;S CAR — Luxury Cars_files/bugatti-6770940_1280.jpg" alt="Bugatti Chiron">
+      <div class="info">
+        <h3>Bugatti Chiron</h3>
+        <p>Price: $3,000,000</p>
+      </div></div></div>
+  </section>
+
+  <!-- DASHBOARD -->
+  <section id="dashboard">
+    <h2>Admin Dashboard — Wall Shop</h2>
+    <div class="stats">
+      <div class="stat">Total Cars: <span id="totalCars">5</span></div>
+      <button id="addNewCar">+ Add New Car</button>
+    </div>
+    <div id="dashGrid" class="car-list"><div class="car">
+      <img src="./HIDIG&#39;S CAR — Luxury Cars_files/rolls-royce-2725311_1280.jpg" alt="Rolls-Royce Phantom">
+      <div class="info">
+        <h3>Rolls-Royce Phantom</h3>
+        <p>$1,200,000</p>
+        <button onclick="deleteCar(0)">Delete</button>
+      </div></div><div class="car">
+      <img src="./HIDIG&#39;S CAR — Luxury Cars_files/lamborghini-4814885_1280.jpg" alt="Lamborghini Aventador">
+      <div class="info">
+        <h3>Lamborghini Aventador</h3>
+        <p>$550,000</p>
+        <button onclick="deleteCar(1)">Delete</button>
+      </div></div><div class="car">
+      <img src="./HIDIG&#39;S CAR — Luxury Cars_files/bentley-3538015_1280.jpg" alt="Bentley Continental GT">
+      <div class="info">
+        <h3>Bentley Continental GT</h3>
+        <p>$220,000</p>
+        <button onclick="deleteCar(2)">Delete</button>
+      </div></div><div class="car">
+      <img src="./HIDIG&#39;S CAR — Luxury Cars_files/ferrari-5280968_1280.jpg" alt="Ferrari SF90">
+      <div class="info">
+        <h3>Ferrari SF90</h3>
+        <p>$625,000</p>
+        <button onclick="deleteCar(3)">Delete</button>
+      </div></div><div class="car">
+      <img src="./HIDIG&#39;S CAR — Luxury Cars_files/bugatti-6770940_1280.jpg" alt="Bugatti Chiron">
+      <div class="info">
+        <h3>Bugatti Chiron</h3>
+        <p>$3,000,000</p>
+        <button onclick="deleteCar(4)">Delete</button>
+      </div></div></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:johnkhaan4682@gmail.com">johnkhaan4682@gmail.com</a></p>
+    <p>Phone: +252906944893</p>
+    <p>Office: Qardho_karkaar_puntland — Available in all countries &amp; cities</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 HIDIG'S CAR. All rights reserved.</p>
+  </footer>
+
+  <!-- LOGIN MODAL -->
+  <div id="loginModal" class="modal" style="display: none;">
+    <div class="modal-content">
+      <h3>Login</h3>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button id="submitLogin">Login</button>
+      <button id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <script src="./HIDIG&#39;S CAR — Luxury Cars_files/script.js.download"></script>
+
+
+</body></html>
